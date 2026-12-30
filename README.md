@@ -18,3 +18,15 @@ View your app in AI Studio: https://ai.studio/apps/drive/1nMBDVugeNWS7VcevttM_3O
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+## Scripts
+
+- `npm run dev` start the dev server
+- `npm run build` production build
+- `npx tsc --noEmit` type-check
+
+Copy `.env.example` to `.env.local` and set `GEMINI_API_KEY`. Note: Vite inlines this key into the client bundle, so do not deploy publicly with a real key; proxy Gemini calls through a server instead.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
